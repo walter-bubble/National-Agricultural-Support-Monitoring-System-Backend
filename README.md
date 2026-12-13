@@ -36,7 +36,7 @@ NASMS uses a layered Spring Boot architecture with ACID transactions, role-based
 
 1. **Clone & Run**:
    ```bash
-   git clone https://github.com
+   git clone https://github.com<your-username>/National-Agricultural-Support-Monitoring-System-Backend.git
    cd National-Agricultural-Support-Monitoring-System-Backend
    ./mvnw spring-boot:run
    ```
@@ -63,4 +63,4 @@ NASMS uses a layered Spring Boot architecture with ACID transactions, role-based
 
 ## License
 
-Licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
